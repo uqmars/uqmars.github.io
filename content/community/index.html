@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community</title>
+    <link rel="icon" href="../img/favicon/favicon.ico" type="image/png"/>
+    <style>
+        /* General Reset */
+        body {
+            font-family: "Inter", sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+
+        /* Container Styling */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Intro Section */
+        .intro {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .intro h1 {
+            font-size: 2.5em;
+            color: #4a4a6a; /* Dark purple */
+            font-weight: bold;
+        }
+
+        .intro p {
+            margin-top: 10px;
+            margin-bottom: 20px;
+            font-size: 1.2em;
+            color: #4a4a6a;
+        }
+
+        /* Header Section */
+        .header {
+        position: relative; /* Needed to position the overlay */
+        width: 100%;
+        aspect-ratio: 10 / 3; /* Set the aspect ratio */
+        overflow: hidden; /* Ensure content stays within bounds */
+        }
+
+        .header img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Ensures the image covers the entire area */
+        display: block;
+        filter: brightness(0.7); /* Darkens the image */
+        }
+
+        /* Section Headings */
+        section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #4a4a6a;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        /* Add space between paragraphs in "Student Driven" section */
+        section h2 + p {
+        margin-bottom: 20px; /* Adjust spacing */
+        }
+
+        /* Add even spacing between headers */
+        section h2 {
+        margin-top: 30px;  /* Increase top margin */
+        margin-bottom: 25px; /* Adjust bottom margin */
+        }
+        
+        /* Past Events Grid */
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        /* Event Card Styling */
+        .event-card {
+            background: #2e3141;
+            color: #ffffff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .event-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .event-card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .event-card h3 {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .event-card p {
+            font-size: 1em;
+            margin-bottom: 15px;
+        }
+
+        .event-card a {
+            color: #add8e6;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .event-card a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+    </style>
+    
+</head>
+<body>
+    <div class="container">
+        <!-- Introduction Section -->
+        <div class="intro">
+            <h1>Community</h1>
+            <p>Discover how UQ MARS can enhance your university experience by providing opportunities to build technical expertise, develop lifelong friendships, 
+                and gain valuable insights into the world of robotics and mechatronics.</p>
+        </div>
+
+        <!-- Header Section -->
+        <div class="header">
+            <img src="../img/media/2024-launch.jpg" alt="About UQ MARS">
+        </div>
+
+        <!-- Events Section -->
+        <section>
+            <h2>Events</h2>
+            <p>
+                At UQ MARS, we host a diverse range of events to inspire and engage our community. Our signature hackathons challenge 
+                members to think creatively and develop innovative solutions to real-world problems in a high-energy, collaborative environment. 
+                We also organize industry talks and seminars, where professionals share insights into cutting-edge technologies, career advice, and 
+                advancements in robotics and mechatronics. For a more immersive experience, our industry site visits provide a behind-the-scenes look at 
+                leading companies and research facilities, giving members an opportunity to learn directly from experts in the field. Additionally, our workshops 
+                focus on building essential technical skills, while social events like trivia nights and games evenings offer a fun and relaxed space for students to 
+                connect. Each event is thoughtfully designed to foster collaboration, spark innovation, and strengthen the bond within our thriving robotics community.
+            </p>
+        </section>
+
+        <!-- Past Events Section -->
+        <section>
+            <h2>Past Events</h2>
+            <!--<p>Recordings and blog posts about some of our more notable past events.</p>-->
+            <div class="events-grid">
+                <!-- Event Card 1 -->
+                <div class="event-card">
+                    <img src="../img/media/uqmars-hackathon-2022.jpg" alt="Arduino Hackathon">
+                    <h3>Arduino Hackathon 2022</h3>
+                    <p>Members of UQ MARS, Robogals Brisbane, and QUT Robotics came together to develop solutions to the theme of assistive technology in a timed event spanning three days.</p>
+                    <!--<a href="#">Watch Recording</a> -->
+                </div>
+
+                <!-- Event Card 2 -->
+                <div class="event-card">
+                    <img src="../img/media/poseEstimation.png" alt="Pose Estimation Talk">
+                    <h3>Pose Estimation Talk</h3>
+                    <p>Dr Tyson Phillips talks about pose estimation, localisation, and LiDAR, and how these can be used to find Chicken McNuggets.</p>
+                    <!--<a href="#">Watch Recording</a> -->
+                </div>
+
+                <!-- Event Card 3 -->
+                <div class="event-card">
+                    <img src="../img/media/scotWilliamsMay.png" alt="PCBs in Industry">
+                    <h3>PCBs in Industry</h3>
+                    <p>PCB expert Scott Williams shares his top tips to improve your circuit board design skills in this industry seminar.</p>
+                    <!--<a href="#">Watch Recording</a> -->
+                </div>
+
+                <!-- Event Card 4 -->
+                <div class="event-card">
+                    <img src="../img/media/nasaMay2021.png" alt="NASA Conference">
+                    <h3>NASA Conference</h3>
+                    <p>Dr Ravi Margasahayam talks about his 28-year career in Systems and Safety Engineering, working at NASA on the forefront of space technology.</p>
+                    <!--<a href="#">Watch Recording</a> -->
+                </div>
+
+                <!-- Event Card 5 -->
+                <div class="event-card">
+                    <img src="../img/media/tgrApr2021.png" alt="Tiny Giant Robot Talk">
+                    <h3>Tiny Giant Robot Talk</h3>
+                    <p>Dr Pauline Pounds shares her research on a bipedal walking robot she calls the "Tiny Giant Robot."</p>
+                    <!--<a href="#">Watch Recording</a> -->
+                </div>
+
+                <!-- Event Card 6 -->
+                <div class="event-card">
+                    <img src="../img/media/csiroApr2021.jpg" alt="CSIRO Site Visit">
+                    <h3>CSIRO Site Visit 2021</h3>
+                    <p>A tour of the CSIRO's Queensland Centre for Advanced Technology's robotics research and development facility.</p>
+                    <!--<a href="#">Watch Recording</a> -->
+                </div>
+            </div>
+        </section>
+        
+    </div>
+</body>
+</html>
