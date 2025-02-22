@@ -1,5 +1,5 @@
 <!-- UQ MARS Upcoming Events -->
-<div class="section" style="background-color: var(--dark-purple); color: var(--white); padding: 20px; border-radius: 10px;">
+<div class="section" style="background-color: var(--dark-purple); color: var(--white); padding: 20px; border-radius: 0px;">
     <div class="columns is-centered">
         <div class="column has-text-centered is-8-desktop">
             <h1 class="title is-centered has-text-centered" style="color: var(--blue);">Upcoming Events</h1>
@@ -34,7 +34,7 @@
 </div>
 
 <style>
-   /* Section Styling - Fixes White Rounded Corners */
+   /* Section Styling - Ensures Full Background & Removes White Corners */
     .section {
         display: flex;
         justify-content: center; /* Centers contents */
@@ -42,8 +42,9 @@
         text-align: center;
         flex-direction: column;
         width: 100%;
-        background-color: var(--dark-purple); /* Ensure background is fully covering */
-        border-radius: 0; /* Removes white rounded corners */
+        background-color: var(--dark-purple); /* Ensure full background */
+        border-radius: 0; /* Removes any rounded corners */
+        overflow: hidden; /* Prevents white areas from appearing */
     }
 
     /* Event Container - Centers Inside Section */
@@ -60,8 +61,8 @@
 
     /* Event Box - Ensures Uniform Size */
     .event-box {
-        width: 250px; /* Fixed width to ensure consistency */
-        height: 160px; /* Fixed height to prevent layout shifts */
+        width: 260px; /* Fixed width */
+        height: 180px; /* Fixed height */
         padding: 20px;
         background-color: rgba(255, 255, 255, 0.1);
         color: var(--white);
@@ -101,7 +102,7 @@
         white-space: normal;
     }
 
-    /* Responsive: Allow Wrapping for Medium Screens */
+    /* Mobile & Tablet Fixes */
     @media (max-width: 1200px) {
         #events-box {
             flex-wrap: wrap;
@@ -109,15 +110,24 @@
         }
     }
 
-    /* Mobile View: Stack Boxes */
+    /* Fully Centers on Mobile */
     @media (max-width: 768px) {
+        .section {
+            align-items: center;
+            text-align: center;
+            padding: 20px 10px;
+        }
+
         #events-box {
             flex-wrap: wrap;
-        }
-        .event-box {
+            justify-content: center;
             width: 100%;
+        }
+
+        .event-box {
+            width: 90%; /* Makes sure event boxes are centered */
             max-width: 300px;
-            height: auto; /* Adjusts for mobile */
+            height: auto; /* Adjusts height dynamically */
         }
     }
 </style>
