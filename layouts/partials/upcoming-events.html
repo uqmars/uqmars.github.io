@@ -1,5 +1,5 @@
 <!-- UQ MARS Upcoming Events -->
-<div class="section" style="background-color: var(--dark-purple); color: var(--white); padding: 20px; border-radius: 0px;">
+<div class="event-section" style="background-color: var(--dark-purple); color: var(--white); padding: 20px; border-radius: 0px;">
     <div class="columns is-centered">
         <div class="column has-text-centered is-8-desktop">
             <h1 class="title is-centered has-text-centered" style="color: var(--blue);">Upcoming Events</h1>
@@ -34,36 +34,47 @@
 </div>
 
 <style>
-   /* Section Styling - Ensures Full Background & Removes White Corners */
-    .section {
+    /* SECTION - Ensures Full Background & Proper Centering */
+    .event-section {
         display: flex;
-        justify-content: center; /* Centers contents */
+        flex-direction: column;
+        justify-content: center;
         align-items: center;
         text-align: center;
-        flex-direction: column;
         width: 100%;
-        background-color: var(--dark-purple); /* Ensure full background */
-        border-radius: 0; /* Removes any rounded corners */
-        overflow: hidden; /* Prevents white areas from appearing */
+        background-color: var(--dark-purple);
+        border-radius: 0;
+        overflow: hidden;
+        padding: 40px 0;
     }
 
-    /* Event Container - Centers Inside Section */
+    /* FIX: Ensure Bulma’s .columns is properly centered */
+    .event-section .columns {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        width: 100% !important;
+        margin: 0 auto !important;
+    }
+
+    /* EVENT CONTAINER - Always Centered */
     #events-box {
         display: flex;
-        justify-content: center; /* Ensures event boxes are evenly distributed */
-        align-items: flex-start;
-        flex-wrap: nowrap; /* Keeps everything in one row */
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
         width: 100%;
-        max-width: 1300px; /* Prevents stretching */
-        margin: 0 auto; /* Centers the container */
-        padding: 0 5vw; /* Adds slight side padding */
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 5vw;
+        gap: 15px;
     }
 
-    /* Event Box - Ensures Uniform Size */
+    /* EVENT BOX - Ensures Consistent Size & Alignment */
     .event-box {
-        width: 260px; /* Fixed width */
-        height: 180px; /* Fixed height */
-        padding: 20px;
+        width: 260px; /* Uniform width for all boxes */
+        height: 170px; /* Ensures all event boxes stay the same size */
+        padding: 15px;
         background-color: rgba(255, 255, 255, 0.1);
         color: var(--white);
         border-radius: 10px;
@@ -72,36 +83,83 @@
         display: flex;
         flex-direction: column;
         justify-content: center;
+        align-items: center;
+        margin: 5px;
     }
 
-    /* Hover Effect */
+    /* Fix: Hover Effect */
     .event-box:hover {
         transform: translateY(-5px);
     }
 
-    /* Event Title */
+    /* EVENT TITLE */
     .event-title {
         color: var(--blue);
         font-weight: bold;
+        font-size: 16px;
         margin-bottom: 5px;
     }
 
-    /* Keep Time on One Line */
+    /* EVENT TIME - Always Stays on One Line */
     .event-time {
         font-weight: bold;
         color: var(--white);
-        display: inline-block;
+        font-size: 14px;
         white-space: nowrap;
     }
 
-    /* Allow Location to Wrap */
+    /* EVENT LOCATION */
     .event-location {
         font-weight: normal;
         color: rgba(255, 255, 255, 0.8);
-        display: block;
+        font-size: 13px;
         white-space: normal;
     }
+
+    /* LARGE SCREENS - Keeps Events in One Row */
+    @media screen and (min-width: 1080px) {
+        #events-box {
+            max-width: 1200px;
+            justify-content: center;
+            flex-wrap: nowrap;
+        }
+    }
+
+    /* MOBILE FIX - GUARANTEED FULL CENTERING */
+    @media screen and (max-width: 1500px) {
+        /* 1. Make sure #events-box stacks properly */
+        #events-box {
+            flex-direction: column;
+            align-items: center;
+            justify-content: center; /* Force centering */
+            width: 100%;
+        }
+
+        /* 2. Ensure event boxes are centered */
+        .event-box {
+            width: 100%;
+            max-width: 320px;
+            height: auto;
+            padding: 15px;
+            margin: 10px auto; /* Force absolute centering */
+        }
+
+        /* 3. Adjust Text for Mobile */
+        .event-title {
+            font-size: 15px;
+        }
+
+        .event-time,
+        .event-location {
+            font-size: 13px;
+        }
+    }
 </style>
+
+ 
+ 
+ 
+
 
 <script>
     async function getCalendar() {
