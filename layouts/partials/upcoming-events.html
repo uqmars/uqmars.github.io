@@ -87,91 +87,73 @@
 
 <script>
     async function getCalendar() {
-        const calendarId = "c_643bc5bfc2de263ad42b1662d83857fb29e5ee44f962c77358518c4a4d16fc59@group.calendar.google.com";
-        const apiKey = "AIzaSyBeCxdNDOjbPrwjPzPMj_XVBGP4jOAUIIQ";
-        const url = `https://www.googleapis.com/calendar/v3/calendars/${calendarId}/events?maxResults=5&orderBy=startTime&singleEvents=true&timeMin=${new Date().toISOString()}&key=${apiKey}`;
+    const calendarId = "c_643bc5bfc2de263ad42b1662d83857fb29e5ee44f962c77358518c4a4d16fc59@group.calendar.google.com";
+    const apiKey = "AIzaSyBeCxdNDOjbPrwjPzPMj_XVBGP4jOAUIIQ";
+    const url = `https://www.googleapis.com/calendar/v3/calendars/${calendarId}/events?maxResults=5&orderBy=startTime&singleEvents=true&timeMin=${new Date().toISOString()}&key=${apiKey}`;
 
-        try {
-            const response = await fetch(url, { headers: { Accept: "application/json" } });
-            const data = await response.json();
-            const eventsBox = document.getElementById("events-box");
+    try {
+        const response = await fetch(url, { headers: { Accept: "application/json" } });
+        const data = await response.json();
+        const eventsBox = document.getElementById("events-box");
 
-            if (!data.items || data.items.length === 0) {
-                const emptyTemplate = document.getElementById("events-empty");
-                eventsBox.appendChild(emptyTemplate.content.cloneNode(true));
-                return;
+        if (!data.items || data.items.length === 0) {
+            console.warn("No events found or API fetch failed.");
+            const emptyTemplate = document.getElementById("events-empty");
+            eventsBox.appendChild(emptyTemplate.content.cloneNode(true));
+            return;
+        }
+
+        data.items.forEach(event => {
+            const template = document.getElementById("event-item-template");
+            const newItem = template.content.cloneNode(true);
+
+            // Ensure all elements exist before setting content
+            const titleElem = newItem.querySelector("#event-name");
+            const timeElem = newItem.querySelector("#event-time");
+            const locationElem = newItem.querySelector("#event-location");
+
+            if (!titleElem || !timeElem || !locationElem) {
+                console.error("Skipping event due to missing elements:", event);
+                return; // Skip this event if any required element is missing
             }
 
-            let eventElements = [];
+            // Set event details
+            titleElem.textContent = event.summary;
+            titleElem.classList.add("event-title");
 
-            data.items.forEach(event => {
-                const template = document.getElementById("event-item-template");
-                const newItem = template.content.cloneNode(true);
+            timeElem.classList.add("event-time");
+            if (event.start.date) {
+                let startDate = new Date(event.start.date);
+                let endDate = new Date(event.end.date);
+                endDate.setDate(endDate.getDate() - 1);
+                timeElem.innerHTML = `<span class="event-time-container">${startDate.toDateString()} - ${endDate.toDateString()}</span>`;
+            } else {
+                let formattedTime = new Date(event.start.dateTime).toLocaleString("en-AU", {
+                    weekday: "long",
+                    day: "numeric",
+                    month: "short"
+                });
 
-                // Event title
-                const titleElem = newItem.querySelector("#event-name");
-                titleElem.textContent = event.summary;
-                titleElem.classList.add("event-title");
+                let formattedHour = new Date(event.start.dateTime).toLocaleTimeString("en-AU", {
+                    hour: "numeric",
+                    minute: "numeric"
+                });
 
-                // Event time (Ensures date and time stay together)
-                const timeElem = newItem.querySelector("#event-time");
-                timeElem.classList.add("event-time");
+                timeElem.innerHTML = `<span class="event-time-container">${formattedTime} ${formattedHour}</span>`;
+            }
 
-                if (event.start.date) {
-                    let startDate = new Date(event.start.date);
-                    let endDate = new Date(event.end.date);
-                    endDate.setDate(endDate.getDate() - 1);
-                    timeElem.innerHTML = `<span class="event-time-container">${startDate.toDateString()} - ${endDate.toDateString()}</span>`;
-                } else {
-                    let formattedTime = new Date(event.start.dateTime).toLocaleString("en-AU", {
-                        weekday: "long",
-                        day: "numeric",
-                        month: "short"
-                    });
+            locationElem.textContent = event.location || "Location TBD";
+            locationElem.classList.add("event-location");
 
-                    let formattedHour = new Date(event.start.dateTime).toLocaleTimeString("en-AU", {
-                        hour: "numeric",
-                        minute: "numeric"
-                    });
+            newItem.querySelector("#event-link").href = event.htmlLink;
 
-                    // Wrap date and time inside a span to ensure they stay together
-                    timeElem.innerHTML = `<span class="event-time-container">${formattedTime} ${formattedHour}</span>`;
-                }
+            eventsBox.appendChild(newItem);
+        });
 
-                // Event location (Ensures it stays on one line)
-                const locationElem = newItem.querySelector("#event-location");
-                locationElem.textContent = event.location || "Location TBD";
-                locationElem.classList.add("event-location");
-
-                // Event link
-                newItem.querySelector("#event-link").href = event.htmlLink;
-
-                eventElements.push(newItem);
-                eventsBox.appendChild(newItem);
-            });
-
-            // Ensure all boxes have the same height
-            equalizeHeights(eventElements);
-
-        } catch (error) {
-            console.error("Failed to fetch events:", error);
-        }
+    } catch (error) {
+        console.error("Failed to fetch events:", error);
     }
+}
 
-    function equalizeHeights(elements) {
-    if (!elements || elements.length === 0) return; // 🚨 Prevents modifying undefined elements
-
-    let maxHeight = 0;
-    elements.forEach(el => {
-        if (el) { // Ensure the element exists before modifying it
-            el.style.height = "auto"; // Reset height
-            maxHeight = Math.max(maxHeight, el.offsetHeight);
-        }
-    });
-
-    elements.forEach(el => {
-        if (el) el.style.height = maxHeight + "px"; // Apply the max height safely
-    });
-    }
-    getCalendar();
+getCalendar();
 </script>
