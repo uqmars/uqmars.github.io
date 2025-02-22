@@ -34,17 +34,34 @@
 </div>
 
 <style>
-    /* Ensure all event boxes have the same height */
-    #events-box {
+   /* Section Styling - Fixes White Rounded Corners */
+    .section {
         display: flex;
-        justify-content: center;
-        gap: 15px; /* Back to original spacing */
-        flex-wrap: wrap;
+        justify-content: center; /* Centers contents */
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--dark-purple); /* Ensure background is fully covering */
+        border-radius: 0; /* Removes white rounded corners */
     }
 
-    /* Event Box Styling */
+    /* Event Container - Centers Inside Section */
+    #events-box {
+        display: flex;
+        justify-content: center; /* Ensures event boxes are evenly distributed */
+        align-items: flex-start;
+        flex-wrap: nowrap; /* Keeps everything in one row */
+        width: 100%;
+        max-width: 1300px; /* Prevents stretching */
+        margin: 0 auto; /* Centers the container */
+        padding: 0 5vw; /* Adds slight side padding */
+    }
+
+    /* Event Box - Ensures Uniform Size */
     .event-box {
-        min-width: 200px;
+        width: 250px; /* Fixed width to ensure consistency */
+        height: 160px; /* Fixed height to prevent layout shifts */
         padding: 20px;
         background-color: rgba(255, 255, 255, 0.1);
         color: var(--white);
@@ -61,27 +78,47 @@
         transform: translateY(-5px);
     }
 
-    /* Styled Event Title */
+    /* Event Title */
     .event-title {
         color: var(--blue);
         font-weight: bold;
         margin-bottom: 5px;
     }
 
-    /* Keep time on one line */
+    /* Keep Time on One Line */
     .event-time {
         font-weight: bold;
         color: var(--white);
         display: inline-block;
-        white-space: nowrap; /* Prevents breaking */
+        white-space: nowrap;
     }
 
-    /* Allow location to wrap naturally */
+    /* Allow Location to Wrap */
     .event-location {
         font-weight: normal;
         color: rgba(255, 255, 255, 0.8);
-        display: block; /* Allows location to wrap */
-        white-space: normal; /* Location text can break onto new lines */
+        display: block;
+        white-space: normal;
+    }
+
+    /* Responsive: Allow Wrapping for Medium Screens */
+    @media (max-width: 1200px) {
+        #events-box {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+    }
+
+    /* Mobile View: Stack Boxes */
+    @media (max-width: 768px) {
+        #events-box {
+            flex-wrap: wrap;
+        }
+        .event-box {
+            width: 100%;
+            max-width: 300px;
+            height: auto; /* Adjusts for mobile */
+        }
     }
 </style>
 
