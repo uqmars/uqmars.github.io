@@ -159,13 +159,19 @@
     }
 
     function equalizeHeights(elements) {
-        let maxHeight = 0;
-        elements.forEach(el => {
-            el.style.height = "auto";
-            maxHeight = Math.max(maxHeight, el.offsetHeight);
-        });
-        elements.forEach(el => el.style.height = maxHeight + "px");
-    }
+    if (!elements || elements.length === 0) return; // 🚨 Prevents modifying undefined elements
 
+    let maxHeight = 0;
+    elements.forEach(el => {
+        if (el) { // Ensure the element exists before modifying it
+            el.style.height = "auto"; // Reset height
+            maxHeight = Math.max(maxHeight, el.offsetHeight);
+        }
+    });
+
+    elements.forEach(el => {
+        if (el) el.style.height = maxHeight + "px"; // Apply the max height safely
+    });
+    }
     getCalendar();
 </script>
