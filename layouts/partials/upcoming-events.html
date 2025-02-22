@@ -13,8 +13,8 @@
                     <a id="event-link" href="#" target="_blank">
                         <div class="tile is-child box event-box">
                             <h3 class="is-size-5 event-title" id="event-name"></h3>
-                            <h4 class="is-size-6" id="event-time"></h4>
-                            <h4 class="is-size-6" id="event-location"></h4>
+                            <h4 class="is-size-6 event-time" id="event-time"></h4>
+                            <h4 class="is-size-6 event-location" id="event-location"></h4>
                         </div>
                     </a>
                 </div>
@@ -38,7 +38,7 @@
     #events-box {
         display: flex;
         justify-content: center;
-        gap: 15px;
+        gap: 15px; /* Back to original spacing */
         flex-wrap: wrap;
     }
 
@@ -68,21 +68,25 @@
         margin-bottom: 5px;
     }
 
-    /* Make the Date & Time Stand Out */
+    /* Keep time on one line */
     .event-time {
         font-weight: bold;
-        color: var(--white); /* Keep it clear and readable */
+        color: var(--white);
+        display: inline-block;
+        white-space: nowrap; /* Prevents breaking */
     }
 
-    /* Location stays normal weight */
+    /* Allow location to wrap naturally */
     .event-location {
         font-weight: normal;
-        color: rgba(255, 255, 255, 0.8); /* Slightly dimmer */
+        color: rgba(255, 255, 255, 0.8);
+        display: block; /* Allows location to wrap */
+        white-space: normal; /* Location text can break onto new lines */
     }
 </style>
 
 <script>
-        async function getCalendar() {
+    async function getCalendar() {
         const calendarId = "c_643bc5bfc2de263ad42b1662d83857fb29e5ee44f962c77358518c4a4d16fc59@group.calendar.google.com";
         const apiKey = "AIzaSyBeCxdNDOjbPrwjPzPMj_XVBGP4jOAUIIQ";
         const url = `https://www.googleapis.com/calendar/v3/calendars/${calendarId}/events?maxResults=5&orderBy=startTime&singleEvents=true&timeMin=${new Date().toISOString()}&key=${apiKey}`;
@@ -91,13 +95,13 @@
             const response = await fetch(url, { headers: { Accept: "application/json" } });
             const data = await response.json();
             const eventsBox = document.getElementById("events-box");
-            
+
             if (!data.items || data.items.length === 0) {
                 const emptyTemplate = document.getElementById("events-empty");
                 eventsBox.appendChild(emptyTemplate.content.cloneNode(true));
                 return;
             }
-            
+
             let eventElements = [];
 
             data.items.forEach(event => {
@@ -107,26 +111,37 @@
                 // Event title
                 const titleElem = newItem.querySelector("#event-name");
                 titleElem.textContent = event.summary;
-                titleElem.classList.add("event-title"); // Apply styling
+                titleElem.classList.add("event-title");
 
-                // Event time
+                // Event time (Ensures date and time stay together)
                 const timeElem = newItem.querySelector("#event-time");
-                timeElem.classList.add("event-time"); // Apply styling
+                timeElem.classList.add("event-time");
+
                 if (event.start.date) {
                     let startDate = new Date(event.start.date);
                     let endDate = new Date(event.end.date);
                     endDate.setDate(endDate.getDate() - 1);
-                    timeElem.textContent = `${startDate.toDateString()} - ${endDate.toDateString()}`;
+                    timeElem.innerHTML = `<span class="event-time-container">${startDate.toDateString()} - ${endDate.toDateString()}</span>`;
                 } else {
-                    timeElem.textContent = new Date(event.start.dateTime).toLocaleString("en-AU", {
-                        weekday: "long", day: "numeric", month: "short", hour: "numeric", minute: "numeric"
+                    let formattedTime = new Date(event.start.dateTime).toLocaleString("en-AU", {
+                        weekday: "long",
+                        day: "numeric",
+                        month: "short"
                     });
+
+                    let formattedHour = new Date(event.start.dateTime).toLocaleTimeString("en-AU", {
+                        hour: "numeric",
+                        minute: "numeric"
+                    });
+
+                    // Wrap date and time inside a span to ensure they stay together
+                    timeElem.innerHTML = `<span class="event-time-container">${formattedTime} ${formattedHour}</span>`;
                 }
 
-                // Event location
+                // Event location (Ensures it stays on one line)
                 const locationElem = newItem.querySelector("#event-location");
                 locationElem.textContent = event.location || "Location TBD";
-                locationElem.classList.add("event-location"); // Apply styling
+                locationElem.classList.add("event-location");
 
                 // Event link
                 newItem.querySelector("#event-link").href = event.htmlLink;
@@ -146,7 +161,7 @@
     function equalizeHeights(elements) {
         let maxHeight = 0;
         elements.forEach(el => {
-            el.style.height = "auto"; // Reset height
+            el.style.height = "auto";
             maxHeight = Math.max(maxHeight, el.offsetHeight);
         });
         elements.forEach(el => el.style.height = maxHeight + "px");
