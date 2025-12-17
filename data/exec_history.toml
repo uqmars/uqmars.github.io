@@ -1,0 +1,92 @@
+[[years]]
+    year = 2025
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "quinnhorton"
+            role = "President"
+	[[years.categories.execs]]
+	    id = "binarawasala"
+            role = "Secretary"
+	[[years.categories.execs]]
+            id = "samanthakrause"
+            role = "Treasurer"
+	[[years.categories.execs]]
+            id = "phillipreid"
+            role = "Vice President (Mechatronics)"
+	[[years.categories.execs]]
+            id = "slatersammut"
+            role = "Vice President (Robotics)"
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "zacapelt"
+            role = "Competitions Lead"
+	[[years.categories.execs]]
+            id = "alanacawthorne"
+            role = "Marketing Lead"
+	[[years.categories.execs]]
+            id = "josephhatcliff"
+            role = "Technical Lead"
+	[[years.categories.execs]]
+            id = "shaariqjaldin"
+            role = "Partnerships Lead"
+	[[years.categories.execs]]
+            id = "oscarlloyd"
+            role = "Projects Lead"
+	[[years.categories.execs]]
+            id = "erinmcgrath"
+            role = "Outreach Lead"
+	[[years.categories.execs]]
+            id = "ganeshsrinivasa"
+            role = "Workshops Lead"
+	[[years.categories.execs]]
+            id = "ethanney"
+            role = "Events Lead"
+[[years]]
+    year = 2024
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "quinnhorton"
+            role = "President"
+	[[years.categories.execs]]
+	    id = "macrogers"
+            role = "Secretary"
+	[[years.categories.execs]]
+            id = "slatersammut"
+            role = "Treasurer"
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "zacapelt"
+            role = "Competitions Lead"
+	[[years.categories.execs]]
+            id = "joshpenner"
+            role = "Marketing Lead"
+	[[years.categories.execs]]
+            id = "ethanney"
+            role = "Technical Officer"
+	[[years.categories.execs]]
+            id = "yoganshbhalla"
+            role = "Partnerships Coordinator"
+	[[years.categories.execs]]
+            id = "benjamintran"
+            role = "Projects Lead"
+	[[years.categories.execs]]
+            id = "rafayanwar"
+            role = "Outreach Lead"
+	[[years.categories.execs]]
+            id = "binarawasala"
+            role = "Workshops Lead"
+	[[years.categories.execs]]
+            id = "alexanderstrang"
+            role = "Events Lead"
+	[[years.categories.execs]]
+            id = "oscarlloyd"
+            role = "General Executive"
+	[[years.categories.execs]]
+            id = "phillipreid"
+            role = "General Executive"
+	[[years.categories.execs]]
+            id = "saraalaei"
+            role = "General Executive"
+	[[years.categories.execs]]
+            id = "lukepidgeon"
+            role = "General Executive"
