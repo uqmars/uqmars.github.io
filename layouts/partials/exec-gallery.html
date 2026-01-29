@@ -1,0 +1,37 @@
+{{ $given_year := int .year }}
+{{ if eq $given_year "all" }}
+    {{ $data := sort site.Data.exec_history.years "year" "desc" }}
+    {{ range $data }}
+	<h2>{{ .year }}</h2>
+	{{ range .categories }}
+        <div class="team-grid">
+            {{ range .execs }}
+	    {{ $person := index site.Data.exec_details .id }}
+            {{ partial "exec-listing.html" (dict
+                "filename" $person.filename
+                "name" $person.name
+                "role" .role
+                "link" $person.link
+                "tag" $person.tag
+            ) }}
+            {{ end }}
+        </div>
+        {{ end }}
+    {{ end }}
+{{ else }}
+    {{ $data := index (where site.Data.exec_history.years "year" $given_year) 0 }}
+    {{ range $data.categories }}
+    <div class="team-grid">
+        {{ range .execs }}
+        {{ $person := index site.Data.exec_details .id }}
+        {{ partial "exec-listing.html" (dict
+            "filename" $person.filename
+            "name" $person.name
+            "role" .role
+            "link" $person.link
+            "tag" $person.tag
+        ) }}
+        {{ end }}
+    </div>
+    {{ end }}
+{{ end }}

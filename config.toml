@@ -20,3 +20,14 @@ title = "UQ MARS"
     custom_js  = ["js/navigation.js", "js/button-box.js", "js/favicon.js"]
     custom_ico = "img/favicon/favicon.ico"
     custom_fonts = []
+    
+    [params.links]
+	membership = "https://forms.gle/C8ivWvWMhHYFsPT87"
+	merch = "https://www.redbubble.com/people/UQ-MARS/shop"
+	discord = "https://discord.gg/QKwDnZSZhq"
+	linktree = "https://linktr.ee/uqmars"
+	facebook = "https://www.facebook.com/UQMARS/"
+	instagram = "https://instagram.com/uq.mars"
+	linkedin = "https://www.linkedin.com/company/uq-mars/"
+	youtube = "https://www.youtube.com/channel/UCH3GjoKLL3R_1ayjkn9C78A"
+	github = "https://github.com/uqmars"
