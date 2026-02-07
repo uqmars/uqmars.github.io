@@ -1,4 +1,4 @@
-{{ $given_year := int .year }}
+{{ $given_year := .year }}
 {{ if eq $given_year "all" }}
     {{ $data := sort site.Data.exec_history.years "year" "desc" }}
     {{ range $data }}
@@ -19,6 +19,7 @@
         {{ end }}
     {{ end }}
 {{ else }}
+    {{ $given_year := int $given_year }}
     {{ $data := index (where site.Data.exec_history.years "year" $given_year) 0 }}
     {{ range $data.categories }}
     <div class="team-grid">

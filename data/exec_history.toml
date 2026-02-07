@@ -90,3 +90,157 @@
 	[[years.categories.execs]]
             id = "lukepidgeon"
             role = "General Executive"
+[[years]]
+    year = 2023
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "jayhunter"
+	    role = "President"
+	[[years.categories.execs]]
+	    id = "reubenrichardson"
+	    role = "Secretary"
+	[[years.categories.execs]]
+	    id = "quinnhorton"
+	    role = "Treasurer"
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "miguelvalencia"
+	    role = "Perception Specialist"
+	[[years.categories.execs]]
+	    id = "ashmasame"
+	    role = "Projects Lead"
+	[[years.categories.execs]]
+	    id = "shwethanknampalli"
+	    role = "Workshops Lead"
+	[[years.categories.execs]]
+	    id = "hokulsrikanthan"
+	    role = "Marketing"
+	[[years.categories.execs]]
+	    id = "jetgarcia"
+	    role = "Marketing"
+	[[years.categories.execs]]
+	    id = "kellyzhou"
+	    role = "Branding Officer"
+	[[years.categories.execs]]
+	    id = "binarawasala"
+	    role = "Events"
+	[[years.categories.execs]]
+	    id = "ellabazin"
+	    role = "Events"
+	[[years.categories.execs]]
+	    id = "slatersammut"
+	    role = "Sponsorships"
+	[[years.categories.execs]]
+	    id = "ciscojorquera"
+	    role = "Sponsorships"
+	[[years.categories.execs]]
+	    id = "joshualai"
+	    role = "General Executive"
+	[[years.categories.execs]]
+	    id = "shankerdorairajan"
+	    role = "General Executive"
+	[[years.categories.execs]]
+	    id = "alnmadalnmad"
+	    role = "Technical Officer"
+	[[years.categories.execs]]
+	    id = "gracemargaretha"
+	    role = "Subcommittee"
+	[[years.categories.execs]]
+	    id = "benjamintran"
+	    role = "Subcommittee / General Executive"
+	[[years.categories.execs]]
+	    id = "korbentomas"
+	    role = "Subcommittee"
+[[years]]
+    year = 2022
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "joshualai"
+	    role = "President"
+	[[years.categories.execs]]
+	    id = "shankerdorairajan"
+	    role = "Secretary"
+	[[years.categories.execs]]
+	    id = "jayhunter"
+	    role = "Treasurer"
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "matthewcook"
+	    role = "Marketing Officer"
+	[[years.categories.execs]]
+	    id = "konradborn"
+	    role = "Logistical Committee"
+	[[years.categories.execs]]
+	    id = "benvonsnarski"
+	    role = "Technical Officer"
+	[[years.categories.execs]]
+	    id = "ashmasame"
+	    role = "Projects Lead"
+	[[years.categories.execs]]
+	    id = "alnmadalnmad"
+	    role = "General Committee"
+	[[years.categories.execs]]
+	    id = "kellyzhou"
+	    role = "General Committee"
+[[years]]
+    year = 2021
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "joshualai"
+	    role = "President"
+	[[years.categories.execs]]
+	    id = "nicoleharding"
+	    role = "Secretary"
+	[[years.categories.execs]]
+	    id = "callumbreetzke"
+	    role = "Treasurer"
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "anastasialaczko"
+	    role = "Technical Officer"
+	[[years.categories.execs]]
+	    id = "benvonsnarski"
+	    role = "Technical Officer"
+	[[years.categories.execs]]
+	    id = "konradborn"
+	    role = "Logistical Committee"
+	[[years.categories.execs]]
+	    id = "rileybowyer"
+	    role = "Logistical Committee"
+	[[years.categories.execs]]
+	    id = "matthewcook"
+	    role = "Marketing Officer"
+	[[years.categories.execs]]
+	    id = "harshajoshi"
+	    role = "General Committee"
+[[years]]
+    year = 2020
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "cameronstroud"
+	    role = "President"
+	[[years.categories.execs]]
+	    id = "keithcunningham"
+	    role = "Secretary"
+	[[years.categories.execs]]
+	    id = "nickjones"
+	    role = "Treasurer"
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "matthewcook"
+	    role = "Marketing Officer"
+	[[years.categories.execs]]
+	    id = "callumbreetzke"
+	    role = "Social Engagement Officer"
+	[[years.categories.execs]]
+	    id = "anastasialaczko"
+	    role = "Technical Officer"
+	[[years.categories.execs]]
+	    id = "konradborn"
+	    role = "Welfare Officer"
+	[[years.categories.execs]]
+	    id = "nicoleharding"
+	    role = "Logistical Committee"
+	[[years.categories.execs]]
+	    id = "rileybowyer"
+	    role = "Logistical Committee"

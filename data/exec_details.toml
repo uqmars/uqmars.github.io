@@ -9,12 +9,12 @@
     link = "https://www.linkedin.com/in/binara-wasala-9aa154287/"
     tag = "@binarawasala"
 [samanthakrause]
-    filename = "samanthakrause.png"
+    filename = "2025/samanthakrause.png"
     name = "Samantha Krause"
     link = "https://www.linkedin.com/in/samantha-krause-32a11a268/"
     tag = "@samanthakrause"
 [phillipreid]
-    filename = "phillipreid.jpg"
+    filename = "2025/phillipreid.jpg"
     name = "Phillip Reid"
     link = "https://www.linkedin.com/in/phillip-reid-580929231/"
     tag = "@phillipreid"
@@ -24,83 +24,216 @@
     link = "https://www.linkedin.com/in/slater-sammut-8560511a2/"
     tag = "@slatersammut"
 [zacapelt]
-    filename = "zacapelt.png"
+    filename = "2024/zacapelt.png"
     name = "Zac Apelt"
     link = "https://www.linkedin.com/in/zac-apelt-237090214/"
     tag = "@zacapelt"
 [alanacawthorne]
-    filename = "alanacawthorne.jpg"
+    filename = "2025/alanacawthorne.jpg"
     name = "Alana Cawthorne"
     link = "https://www.linkedin.com/in/alana-cawthorne-a93771317/"
     tag = "@alanacawthorne"
 [josephhatcliff]
-    filename = "josephhatcliff.jpg"
+    filename = "2025/josephhatcliff.jpg"
     name = "Joseph Hatcliff"
     link = "https://www.linkedin.com/in/josephhatcliff/"
     tag = "@josephhatcliff"
 [shaariqjaldin]
-    filename = "shaariqjaldin.jpg"
+    filename = "2025/shaariqjaldin.jpg"
     name = "Shaariq Jaldin"
     link = "https://www.linkedin.com/in/shaariq-jaldin-a237b72b8/"
     tag = "@shaariqjaldin"
 [oscarlloyd]
-    filename = "oscarlloyd.jpg"
+    filename = "2024/oscarlloyd.jpg"
     name = "Oscar Lloyd"
     link = "https://linktr.ee/oscar_lloyd/"
     tag = "@oscarlloyd"
 [erinmcgrath]
-    filename = "erinmcgrath.jpg"
+    filename = "2025/erinmcgrath.jpg"
     name = "Erin McGrath"
     link = "https://www.linkedin.com/in/erin-mcgrath-27a170278/"
     tag = "@erinmcgrath"
 [ganeshsrinivasa]
-    filename = "ganeshsrinivasa.jpg"
+    filename = "2025/ganeshsrinivasa.jpg"
     name = "Ganesh Srinivasa"
     link = "https://www.linkedin.com/in/ganesh-srinivasa/"
     tag = "@ganeshsrinivasa"
 [ethanney]
-    filename = "ethanney.jpg"
+    filename = "2024/ethanney.jpg"
     name = "Ethan Ney"
     link = "https://www.linkedin.com/in/ethan-ney-5a1bbb268/"
     tag = "@ethanney"
 
 [macrogers]
-    filename = "macrogers.jpg"
+    filename = "2024/macrogers.jpg"
     name = "Mac Rogers"
     link = "https://www.linkedin.com/in/mac-rogers2087/"
     tag = "@macrogers"
 [joshpenner]
-    filename = "joshpenner.jpg"
+    filename = "2024/joshpenner.jpg"
     name = "Josh Penner"
     link = "https://www.linkedin.com/in/josh-penner-b504a925b/"
     tag = "@joshpenner"
 [yoganshbhalla]
-    filename = "yoganshbhalla.jpg"
+    filename = "2024/yoganshbhalla.jpg"
     name = "Yogansh Bhalla"
     link = "https://www.linkedin.com/in/yogansh-bhalla-669656258/"
     tag = "@yoganshbhalla"
 [benjamintran]
-    filename = "benjamintran.jpg"
+    filename = "2024/benjamintran.jpg"
     name = "Benjamin Tran"
     link = "https://www.linkedin.com/in/benjamin-tran-22656a210/"
     tag = "@benjamintran"
 [rafayanwar]
-    filename = "rafayanwar.jpg"
+    filename = "2024/rafayanwar.jpg"
     name = "Rafay Anwar"
     link = "https://www.linkedin.com/in/rafay-anwar-95211b254/"
     tag = "@rafayanwar"
 [alexanderstrang]
-    filename = "alexstrang.jpg"
+    filename = "2024/alexstrang.jpg"
     name = "Alexander Strang"
     link = "https://www.linkedin.com/in/alexander-strang-197007299/"
     tag = "@alexstrang"
 [saraalaei]
-    filename = "saraalaei.jpg"
+    filename = "2024/saraalaei.jpg"
     name = "Sara Alaei"
     link = "https://www.linkedin.com/in/sara-alaei-b00a39226/"
     tag = "@saraalaei"
 [lukepidgeon]
-    filename = "lukepidgeon.jpg"
+    filename = "2024/lukepidgeon.jpg"
     name = "Luke Pidgeon"
     link = "https://www.linkedin.com/in/luke-pidgeon-uq-electrical-engineering-student/"
     tag = "@lukepidgeon"
+
+[jayhunter]
+    filename = "2022/jayhunter.png"
+    name = "Jay Hunter"
+    link = "https://sealgair.dev/"
+    tag = "@jayhunter"
+[reubenrichardson]
+    filename = "2023/reubenrichardson.jpg"
+    name = "Reuben Richardson"
+    link = "https://au.linkedin.com/in/reuben-richardson"
+    tag = "@reubenrichardson"
+[miguelvalencia]
+    filename = "2023/miguelvalencia.jpg"
+    name = "Miguel Valencia"
+    link = "https://au.linkedin.com/in/mvalencia17"
+    tag = "@miggy"
+[ashmasame]
+    filename = "2022/ashmasame.png"
+    name = "Ash Masame"
+    link = "https://au.linkedin.com/in/ash-masame"
+    tag = "@ashmasame"
+[shwethanknampalli]
+    filename = "2023/shwethanknampalli.jpg"
+    name = "Shwethank Nampalli"
+    link = "https://www.linkedin.com/in/shwethank-nampalli-686782225"
+    tag = "@shwethanknampalli"
+[hokulsrikanthan]
+    filename = "2023/hokulsrikanthan.jpg"
+    name = "Hokul Srikanthan"
+    link = "https://au.linkedin.com/in/hokul-srikanthan-65b2b2205"
+    tag = "@hokulsrikanthan"
+[jetgarcia]
+    filename = "2023/jetgarcia.png"
+    name = "Jet Garcia"
+    link = "https://www.linkedin.com/mwlite/in/jet-garcia-a20577221"
+    tag = "@jetgarcia"
+[kellyzhou]
+    filename = "2022/kellyzhou.png"
+    name = "Kelly Zhou"
+    link = "https://www.linkedin.com/in/kelly-z-22877b20a/"
+    tag = "@kellyzhou"
+[ellabazin]
+    filename = "2023/ellabazin.jpg"
+    name = "Ella Bazin"
+    link = "https://www.linkedin.com/in/ella-bazin-b00b66264/"
+    tag = "@ellabazin"
+[ciscojorquera]
+    filename = "2023/franciscorodriguez.jpg"
+    name = "Cisco Jorquera"
+    link = "https://au.linkedin.com/in/francisco-jorquera"
+    tag = "@ciscojorquera"
+[joshualai]
+    filename = "2021/joshualai.png"
+    name = "Joshua Lai"
+    link = "https://au.linkedin.com/in/joshua-lai-uq"
+    tag = "@joshualai"
+[shankerdorairajan]
+    filename = "2022/shankerdorairajan.png"
+    name = "Shanker Dorairajan"
+    link = "https://au.linkedin.com/in/shanker-dorairajan-bbb9711b0"
+    tag = "@shankerdorairajan"
+[alnmadalnmad]
+    filename = "2022/alnmadalnmad.png"
+    name = "Ahmad Abu-Aysha"
+    link = "https://au.linkedin.com/in/ahmadabuaysha"
+    tag = "@alnmadalnmad"
+[gracemargaretha]
+    filename = "2023/gracemargaretha.jpg"
+    name = "Grace Margaretha"
+    link = "https://www.linkedin.com/in/gracemargaretha"
+    tag = "@gracemargaretha"
+[korbentomas]
+    filename = "2023/korbentomas.jpg"
+    name = "Korben Tomas"
+    link = "#"
+    tag = "@korbentomas"
+
+[harshajoshi]
+    filename = "2021/harshajoshi.jpg"
+    name = "Harsha Joshi"
+    link = "https://au.linkedin.com/in/harsha-joshi-a423a1180"
+    tag = "@harshajoshi"
+[benvonsnarski]
+    filename = "2021/benvonsnarski.png"
+    name = "Ben von Snarski"
+    link = "https://au.linkedin.com/in/benjamin-von-snarski-449b35186"
+    tag = "@benvonsnarski"
+
+[cameronstroud]
+    filename = "2020/cameronstroud.jpg"
+    name = "Cameron Stroud"
+    link = "https://au.linkedin.com/in/cstroud"
+    tag = "@cameronstroud"
+[keithcunningham]
+    filename = "2020/keithcunningham.jpg"
+    name = "Keith Cunningham"
+    link = "https://au.linkedin.com/in/kcunningham98"
+    tag = "@keithcunningham"
+[nickjones]
+    filename = "2020/nickjones.jpg"
+    name = "Nick Jones"
+    link = "https://au.linkedin.com/in/nicholasjones99"
+    tag = "@nickjones"
+[matthewcook]
+    filename = "2020/matthewcook.jpg"
+    name = "Matthew Cook"
+    link = "https://au.linkedin.com/in/matthew-cook-418b31141"
+    tag = "@matthewcook"
+[callumbreetzke]
+    filename = "2020/callumbreetzke.jpg"
+    name = "Callum Breetzke"
+    link = "https://au.linkedin.com/in/callum-breetzke"
+    tag = "@callumbreetzke"
+[anastasialaczko]
+    filename = "2020/anastasialaczko.jpg"
+    name = "Anastasia Laczko"
+    link = "https://www.linkedin.com/in/anastasia-laczko"
+    tag = "@anastasialaczko"
+[konradborn]
+    filename = "2020/konradborn.jpg"
+    name = "Konrad Born"
+    link = "https://www.linkedin.com/in/konrad-b-15422518b/"
+    tag = "@konradborn"
+[nicoleharding]
+    filename = "2020/nicoleharding.jpg"
+    name = "Nicole Harding"
+    link = "https://www.linkedin.com/in/neharding/"
+    tag = "@nicoleharding"
+[rileybowyer]
+    filename = "2020/rileybowyer.jpg"
+    name = "Riley Bowyer"
+    link = "https://au.linkedin.com/in/rileybowyer"
+    tag = "@rileybowyer"
