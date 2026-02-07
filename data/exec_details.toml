@@ -1,10 +1,46 @@
+[trevineloos]
+    filename = "2026/trevineloos.jpg"
+    name = "Trevine Loos"
+    link = "https://au.linkedin.com/in/trevineloos"
+    tag = "@trevineloos"
+[lukawagner]
+    filename = "2026/lukawagner.png"
+    name = "Luka Wagner"
+    link = "https://au.linkedin.com/in/luka-wagner-0aa228365"
+    tag = "@lukawagner"
+[liligracebacon]
+    filename = "2026/lilibacon.png"
+    name = "Lili-Grace Bacon"
+    link = "https://au.linkedin.com/in/lili-grace-bacon"
+    tag = "@liligracebacon"
+[jackiecheng]
+    filename = "2026/jackiecheng.jpg"
+    name = "Jackie Cheng"
+    link = "https://au.linkedin.com/in/jackie-cheng-13a4b924a"
+    tag = "@jackiecheng"
+[jordanlucido]
+    filename = "2026/jordanlucido.jpg"
+    name = "Jordan Lucido"
+    link = "https://au.linkedin.com/in/jordan-lucido-4926b7227"
+    tag = "@jordanlucido"
+[tomnguyen]
+    filename = "2026/tomnguyen.jpg"
+    name = "Tom Nguyen"
+    link = "https://www.linkedin.com/in/hoàng-nguyễn-9172b9322"
+    tag = "@tomnguyen"
+[mitchelltaylor]
+    filename = "2026/mitchtaylor.png"
+    name = "Mitchell Taylor"
+    link = "https://au.linkedin.com/in/mitchell-taylor-705137266"
+    tag = "@mitchelltaylor"
+
 [quinnhorton]
-    filename = "quinnhorton.jpg"
+    filename = "2023/quinnhorton.jpg"
     name = "Quinn Horton"
     link = "https://www.linkedin.com/in/quinn-horton/"
     tag = "@quinnhorton"
 [binarawasala]
-    filename = "binarawasala.jpg"
+    filename = "2023/binarawasala.jpg"
     name = "Binara Wasala"
     link = "https://www.linkedin.com/in/binara-wasala-9aa154287/"
     tag = "@binarawasala"
@@ -19,7 +55,7 @@
     link = "https://www.linkedin.com/in/phillip-reid-580929231/"
     tag = "@phillipreid"
 [slatersammut]
-    filename = "slatersammut.jpg"
+    filename = "2023/slatersammut.jpg"
     name = "Slater Sammut"
     link = "https://www.linkedin.com/in/slater-sammut-8560511a2/"
     tag = "@slatersammut"

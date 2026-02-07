@@ -1,4 +1,47 @@
 [[years]]
+    year = 2026
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "binarawasala"
+            role = "President"
+	[[years.categories.execs]]
+	    id = "shaariqjaldin"
+            role = "Secretary"
+	[[years.categories.execs]]
+            id = "samanthakrause"
+            role = "Treasurer"
+	[[years.categories.execs]]
+            id = "trevineloos"
+            role = "Vice President (Mechatronics)"
+	[[years.categories.execs]]
+            id = "lukawagner"
+            role = "Vice President (Robotics)"
+    [[years.categories]]
+	[[years.categories.execs]]
+	    id = "zacapelt"
+            role = "Competitions Lead"
+	[[years.categories.execs]]
+            id = "liligracebacon"
+            role = "Workshops Lead"
+	[[years.categories.execs]]
+            id = "jackiecheng"
+            role = "Events Lead"
+	[[years.categories.execs]]
+            id = "josephhatcliff"
+            role = "Outreach Lead"
+	[[years.categories.execs]]
+            id = "quinnhorton"
+            role = "Technical Lead"
+	[[years.categories.execs]]
+            id = "jordanlucido"
+            role = "Marketing Lead"
+	[[years.categories.execs]]
+            id = "tomnguyen"
+            role = "Projects Lead"
+	[[years.categories.execs]]
+            id = "mitchelltaylor"
+            role = "Partnerships Lead"
+[[years]]
     year = 2025
     [[years.categories]]
 	[[years.categories.execs]]
