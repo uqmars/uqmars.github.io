@@ -50,13 +50,13 @@ section h2 {
 
 /* Add space between paragraphs in "Student Driven" section */
 section h2 + p {
-margin-bottom: 20px; /* Adjust spacing */
+    margin-bottom: 20px; /* Adjust spacing */
 }
 
 /* Add even spacing between headers */
 section h2 {
-margin-top: 30px;  /* Increase top margin */
-margin-bottom: 25px; /* Adjust bottom margin */
+    margin-top: 30px;  /* Increase top margin */
+    margin-bottom: 25px; /* Adjust bottom margin */
 }
 
 
