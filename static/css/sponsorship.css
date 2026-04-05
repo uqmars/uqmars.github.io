@@ -33,9 +33,10 @@ h1 {
 .sponsors-container {
     width: 100%;
     display: flex;
+    flex-wrap: wrap;
     flex-direction: row;
     align-items: stretch;
-    justify-content: space-between;
+    justify-content: space-around;
 }
 .sponsor-category {
     background-color: var(--dark-purple);
@@ -51,6 +52,12 @@ h1 {
     align-items: center;
     justify-content: space-between;
     color: var(--white);
+}
+@media (max-width: 1407px) {
+    .sponsor-category {
+        min-width: 48%;
+        max-width: 95%;
+    }
 }
 .sponsor-category-header {
     text-align: center;
