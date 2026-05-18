@@ -33,7 +33,7 @@ h1 {
 .sponsors-container {
     width: 100%;
     display: flex;
-    gap: 10px
+    gap: 10px;
     flex-wrap: nowrap;
     flex-direction: row;
     align-items: stretch;
@@ -59,6 +59,9 @@ h1 {
     .sponsor-category {
         min-width: 48%;
         max-width: 95%;
+    }
+    .sponsors-container {
+        flex-wrap: wrap;
     }
 }
 .sponsor-category-header {
