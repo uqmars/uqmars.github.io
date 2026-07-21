@@ -68,6 +68,74 @@ margin-top: 30px;  /* Increase top margin */
 margin-bottom: 25px; /* Adjust bottom margin */
 }
 
+/* Flagship Events */
+.flagship-events-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+@media screen and (min-width: 769px) {
+    .flagship-events-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Event Card Styling */
+.flagship-event-card {
+    display: block;
+    background: #2e3141;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flagship-event-card,
+.flagship-event-card:link,
+.flagship-event-card:visited,
+.flagship-event-card:hover,
+.flagship-event-card:focus {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.flagship-event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+}
+
+.flagship-event-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.flagship-event-card h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.flagship-event-card p {
+    font-size: 1em;
+    margin-bottom: 15px;
+}
+
+.flagship-event-card a {
+    color: #add8e6;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.flagship-event-card a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
 /* Past Events Grid */
 .events-grid {
     display: grid;
