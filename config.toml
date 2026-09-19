@@ -4,6 +4,8 @@ baseURL = "https://uqmars.com/"
 languageCode = "en-us"
 title = "UQ MARS"
 
+[security]
+	allowContent = [".html"]
 
 [params]
 
@@ -22,12 +24,12 @@ title = "UQ MARS"
     custom_fonts = []
     
     [params.links]
-	membership = "https://forms.gle/C8ivWvWMhHYFsPT87"
-	merch = "https://www.redbubble.com/people/UQ-MARS/shop"
-	discord = "https://discord.gg/QKwDnZSZhq"
-	linktree = "https://linktr.ee/uqmars"
-	facebook = "https://www.facebook.com/UQMARS/"
-	instagram = "https://instagram.com/uq.mars"
-	linkedin = "https://www.linkedin.com/company/uq-mars/"
-	youtube = "https://www.youtube.com/channel/UCH3GjoKLL3R_1ayjkn9C78A"
-	github = "https://github.com/uqmars"
+		membership = "https://forms.gle/C8ivWvWMhHYFsPT87"
+		merch = "https://www.redbubble.com/people/UQ-MARS/shop"
+		discord = "https://discord.gg/QKwDnZSZhq"
+		linktree = "https://linktr.ee/uqmars"
+		facebook = "https://www.facebook.com/UQMARS/"
+		instagram = "https://instagram.com/uq.mars"
+		linkedin = "https://www.linkedin.com/company/uq-mars/"
+		youtube = "https://www.youtube.com/channel/UCH3GjoKLL3R_1ayjkn9C78A"
+		github = "https://github.com/uqmars"
