@@ -4,6 +4,12 @@ body {
     padding: 0;
     background-color: #f9f9f9;
 }
+h1 {
+    text-align: center;
+    font-size: 3em;
+    color: var(--dark-purple);
+    font-weight: bold;
+}
 .container {
     max-width: 1200px;
     margin: 0 auto;
@@ -11,9 +17,9 @@ body {
 }
 .intro {
     text-align: center;
-    margin-top: 40px;
+    margin-top: 20px;
 }
-.intro h1 {
+.intro h2 {
     font-size: 2.5em;
     color: var(--dark-purple);
     font-weight: bold;
@@ -24,16 +30,87 @@ body {
     font-size: 1.2em;
     color: var(--dark-purple);
 }
+.sponsors-container {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: stretch;
+}
+.sponsor-category {
+    background-color: var(--dark-purple);
+    min-width: 25%;
+    max-width: 35%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 10px 5px;
+    display: flex;
+    flex: 1 1 0; /* 1/3 each column */
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--white);
+}
+@media (max-width: 1407px) {
+    .sponsor-category {
+        min-width: 48%;
+        max-width: 95%;
+    }
+    .sponsors-container {
+        flex-wrap: wrap;
+    }
+}
+.sponsor-category-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.sponsor-category-header h3 {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 1.2em;
+    width: 15em;
+    color: #fff;
+    background-color: var(--blue);
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+.sponsor-logo-container {
+    flex: 1;
+    background-color: var(--white);
+    border: 3px solid var(--blue);
+    width: 100%;
+    padding: 20px;
+    text-align: left;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.portfolios-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: space-between;
+}
 .portfolio {
     background-color: var(--dark-purple);
+    max-width: 48%;
     border: 1px solid #ccc;
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     padding: 20px;
     margin-bottom: 20px;
     display: flex;
-    flex-direction: row;
-    align-items: flex-start;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
     color: var(--white);
 }
 .portfolio-content {
@@ -41,7 +118,7 @@ body {
     margin-right: 20px;
     text-align: left;
 }
-.portfolio h2 {
+.portfolio h3 {
     font-size: 1.3em;
     font-weight: bold;
     margin-bottom: 10px;
@@ -99,3 +176,5 @@ body {
 .button-container a:hover {
     background-color: #6a5acd;
 }
+
+
